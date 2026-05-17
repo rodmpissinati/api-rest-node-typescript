@@ -2,9 +2,9 @@
   "name": "apinodetype",
   "version": "1.0.0",
   "main": "index.js",
-"scripts": {
-  "dev": "ts-node-dev --respawn --transpile-only src/index.ts"
-},
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -15,5 +15,15 @@
     "ts-node-dev": "^2.0.0",
     "typescript": "^6.0.3",
     "yarn": "^1.22.22"
+  },
+  "devDependencies": {
+    "@eslint/css": "^1.2.0",
+    "@eslint/js": "^10.0.1",
+    "@eslint/json": "^1.2.0",
+    "@eslint/markdown": "^8.0.1",
+    "eslint": "^10.4.0",
+    "globals": "^17.6.0",
+    "jiti": "^2.7.0",
+    "typescript-eslint": "^8.59.3"
   }
 }
