@@ -11,7 +11,9 @@
   "description": "",
   "dependencies": {
     "@types/express": "^5.0.6",
+    "dotenv": "^17.4.2",
     "express": "^5.2.1",
+    "http-status-codes": "^2.3.0",
     "ts-node-dev": "^2.0.0",
     "typescript": "^6.0.3",
     "yarn": "^1.22.22"
@@ -21,6 +23,7 @@
     "@eslint/js": "^10.0.1",
     "@eslint/json": "^1.2.0",
     "@eslint/markdown": "^8.0.1",
+    "@types/http-status-codes": "^1.2.0",
     "eslint": "^10.4.0",
     "globals": "^17.6.0",
     "jiti": "^2.7.0",
